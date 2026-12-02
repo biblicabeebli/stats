@@ -211,6 +211,7 @@
 "Label" = "Rótulo";
 "Box" = "Caixa";
 "Frame" = "Quadro";
+"Height" = "Altura";
 "Value" = "Valor";
 "Colorize" = "Colorir";
 "Gradient fill" = "Preenchimento em degradê";

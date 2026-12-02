@@ -211,6 +211,7 @@
 "Label" = "Label";
 "Box" = "Doos"; // translategemma:4b
 "Frame" = "Rand";
+"Height" = "Hoogte";
 "Value" = "Waarde";
 "Colorize" = "Inkleuren";
 "Gradient fill" = "Verloopvulling";

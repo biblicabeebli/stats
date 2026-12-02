@@ -211,6 +211,7 @@
 "Label" = "Popis";
 "Box" = "Políčko";
 "Frame" = "Orámovanie";
+"Height" = "Výška";
 "Value" = "Hodnota";
 "Colorize" = "Vyfarbiť";
 "Gradient fill" = "Prechodová výplň";

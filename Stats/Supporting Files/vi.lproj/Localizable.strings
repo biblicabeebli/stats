@@ -211,6 +211,7 @@
 "Label" = "Nhãn";
 "Box" = "Hộp";
 "Frame" = "Khung";
+"Height" = "Chiều cao";
 "Value" = "Giá trị";
 "Colorize" = "Tô màu";
 "Gradient fill" = "Tô màu chuyển sắc";

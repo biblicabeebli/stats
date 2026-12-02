@@ -211,6 +211,7 @@
 "Label" = "Etichetta";
 "Box" = "Scatola";
 "Frame" = "Riquadro";
+"Height" = "Altezza";
 "Value" = "Valore";
 "Colorize" = "Colora";
 "Gradient fill" = "Riempimento sfumato";

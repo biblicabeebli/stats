@@ -211,6 +211,7 @@
 "Label" = "Tekstmærke";
 "Box" = "Boks";
 "Frame" = "Ramme";
+"Height" = "Højde";
 "Value" = "Værdi";
 "Colorize" = "Farve";
 "Gradient fill" = "Gradientfyld";

@@ -211,6 +211,7 @@
 "Label" = "Etykieta";
 "Box" = "Tło";
 "Frame" = "Ramka";
+"Height" = "Wysokość";
 "Value" = "Wartość";
 "Colorize" = "Kolorowanie";
 "Gradient fill" = "Wypełnienie gradientowe";

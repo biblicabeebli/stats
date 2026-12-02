@@ -211,6 +211,7 @@
 "Label" = "Oznaka";
 "Box" = "Pozadina";
 "Frame" = "Okvir";
+"Height" = "Visina";
 "Value" = "Vrijednost";
 "Colorize" = "Oboji";
 "Gradient fill" = "Gradijentna ispuna";

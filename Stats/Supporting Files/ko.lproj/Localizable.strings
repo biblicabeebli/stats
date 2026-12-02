@@ -211,6 +211,7 @@
 "Label" = "레이블";
 "Box" = "상자";
 "Frame" = "테두리";
+"Height" = "높이";
 "Value" = "값";
 "Colorize" = "색상화";
 "Gradient fill" = "그라데이션 채우기";

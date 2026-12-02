@@ -211,6 +211,7 @@
 "Label" = "Метка";
 "Box" = "Фон"; // translategemma:4b
 "Frame" = "Рамка";
+"Height" = "Высота";
 "Value" = "Значение";
 "Colorize" = "Раскрасить";
 "Gradient fill" = "Градиентная заливка";

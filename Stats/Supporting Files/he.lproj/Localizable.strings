@@ -211,6 +211,7 @@
 "Label" = "תווית";
 "Box" = "קופסא";
 "Frame" = "מסגרת";
+"Height" = "גובה";
 "Value" = "ערך";
 "Colorize" = "הוספת צבע";
 "Gradient fill" = "מילוי הדרגתי";

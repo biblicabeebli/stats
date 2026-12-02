@@ -211,6 +211,7 @@
 "Label" = "Merkelapp";
 "Box" = "Boks";
 "Frame" = "Ramme";
+"Height" = "Høyde";
 "Value" = "Verdi";
 "Colorize" = "Fargelegg";
 "Gradient fill" = "Gradientfyll";

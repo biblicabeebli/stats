@@ -211,6 +211,7 @@
 "Label" = "Tunniste";
 "Box" = "Laatikko";
 "Frame" = "Kehys";
+"Height" = "Korkeus";
 "Value" = "Arvo";
 "Colorize" = "Värjää";
 "Gradient fill" = "Liukuväritäyttö";

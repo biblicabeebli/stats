@@ -170,6 +170,16 @@ open class WidgetWrapper: NSView, widget_p {
         fatalError("init(coder:) has not been implemented")
     }
     
+    // Height mode scales the widget frame from the default drawable height (scale 1) and re-centers it in the menu bar.
+    // Drawing code keys off frame height, so charts scale without further changes.
+    public func setHeight(_ scale: CGFloat) {
+        let menuBarHeight = Constants.Widget.height
+        let baseHeight = menuBarHeight - (2*Constants.Widget.margin.y)
+        let height = baseHeight * scale
+        self.setFrameSize(NSSize(width: self.frame.size.width, height: height))
+        self.setFrameOrigin(NSPoint(x: self.frame.origin.x, y: (menuBarHeight - height) / 2))
+    }
+    
     public func setWidth(_ width: CGFloat) {
         var newWidth = width
         if width == 0 || width == 1 {

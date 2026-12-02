@@ -211,6 +211,7 @@
 "Label" = "Etiqueta";
 "Box" = "Caja";
 "Frame" = "Borde";
+"Height" = "Altura";
 "Value" = "Valor";
 "Colorize" = "Colorear";
 "Gradient fill" = "Relleno degradado";

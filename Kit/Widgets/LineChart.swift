@@ -15,6 +15,7 @@ public class LineChart: WidgetWrapper {
     private var labelState: Bool = false
     private var boxState: Bool = true
     private var frameState: Bool = false
+    private var heightScale: Int = 100
     private var valueState: Bool = false
     private var valueColorState: Bool = false
     private var gradientFillState: Bool = true
@@ -97,6 +98,8 @@ public class LineChart: WidgetWrapper {
         if !preview {
             self.boxState = Store.shared.bool(key: "\(self.title)_\(self.type.rawValue)_box", defaultValue: self.boxState)
             self.frameState = Store.shared.bool(key: "\(self.title)_\(self.type.rawValue)_frame", defaultValue: self.frameState)
+            self.heightScale = Store.shared.int(key: "\(self.title)_\(self.type.rawValue)_heightScale", defaultValue: self.heightScale)
+            self.setHeight(CGFloat(self.heightScale) / 100)
             self.valueState = Store.shared.bool(key: "\(self.title)_\(self.type.rawValue)_value", defaultValue: self.valueState)
             self.labelState = Store.shared.bool(key: "\(self.title)_\(self.type.rawValue)_label", defaultValue: self.labelState)
             self.valueColorState = Store.shared.bool(key: "\(self.title)_\(self.type.rawValue)_valueColor", defaultValue: self.valueColorState)
@@ -299,6 +302,15 @@ public class LineChart: WidgetWrapper {
             )),
             PreferencesRow(localizedString("Box"), component: box),
             PreferencesRow(localizedString("Frame"), component: frame),
+            PreferencesRow(localizedString("Height"), component: self.sliderView(
+                action: #selector(self.changeHeight),
+                value: self.heightScale,
+                initialValue: "\(self.heightScale) %",
+                // 200% height can be required to vertically fill the 16 inch m2 macbook pro's
+                // full menu bar with notch height.
+                min: 100,
+                max: 200
+            )),
             PreferencesRow(localizedString("Gradient fill"), component: self.switchView(
                 action: #selector(self.toggleGradientFill),
                 state: self.gradientFillState
@@ -356,6 +368,17 @@ public class LineChart: WidgetWrapper {
             Store.shared.set(key: "\(self.title)_\(self.type.rawValue)_box", value: self.boxState)
         }
         
+        self.display()
+    }
+    
+    @objc private func changeHeight(_ sender: NSSlider) {
+        let value = Int(sender.doubleValue.rounded())
+        self.heightScale = value
+        if let field = sender.superview?.subviews.compactMap({ $0 as? NSTextField }).first {
+            field.stringValue = "\(value) %"
+        }
+        Store.shared.set(key: "\(self.title)_\(self.type.rawValue)_heightScale", value: value)
+        self.setHeight(CGFloat(value) / 100)
         self.display()
     }
     

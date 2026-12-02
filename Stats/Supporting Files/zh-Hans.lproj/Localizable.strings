@@ -211,6 +211,7 @@
 "Label" = "标签";
 "Box" = "底盒";
 "Frame" = "外框";
+"Height" = "高度";
 "Value" = "数值";
 "Colorize" = "彩色";
 "Gradient fill" = "渐变填充";

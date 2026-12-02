@@ -211,6 +211,7 @@
 "Label" = "Címke megjelenítése";
 "Box" = "Háttér";
 "Frame" = "Keret";
+"Height" = "Magasság";
 "Value" = "Érték megjelenítése";
 "Colorize" = "Színezés";
 "Gradient fill" = "Színátmenetes kitöltés";

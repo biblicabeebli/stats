@@ -211,6 +211,7 @@
 "Label" = "Etiket";
 "Box" = "Kutu";
 "Frame" = "Çerçeve";
+"Height" = "Yükseklik";
 "Value" = "Değer";
 "Colorize" = "Renklendir";
 "Gradient fill" = "Gradyan dolgu";

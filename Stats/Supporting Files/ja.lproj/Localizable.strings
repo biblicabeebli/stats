@@ -211,6 +211,7 @@
 "Label" = "ラベル";
 "Box" = "塗りつぶし";
 "Frame" = "枠線";
+"Height" = "高さ";
 "Value" = "数値";
 "Colorize" = "カラーで表示";
 "Gradient fill" = "グラデーション塗りつぶし";

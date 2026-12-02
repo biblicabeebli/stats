@@ -211,6 +211,7 @@
 "Label" = "Etikett";
 "Box" = "Låda";
 "Frame" = "Ram";
+"Height" = "Höjd";
 "Value" = "Värde";
 "Colorize" = "Färglägg";
 "Gradient fill" = "Övertoningsfyllning";

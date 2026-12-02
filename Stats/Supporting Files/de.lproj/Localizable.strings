@@ -211,6 +211,7 @@
 "Label" = "Beschriftung";
 "Box" = "Box";
 "Frame" = "Rahmen";
+"Height" = "Höhe";
 "Value" = "Wert";
 "Colorize" = "Einfärben";
 "Gradient fill" = "Verlaufsfüllung";

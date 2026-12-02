@@ -211,6 +211,7 @@
 "Label" = "Label";
 "Box" = "Kotak";
 "Frame" = "Bingkai";
+"Height" = "Tinggi";
 "Value" = "Nilai";
 "Colorize" = "Warnai"; // gemma4:31b
 "Gradient fill" = "Isian gradien";

@@ -211,6 +211,7 @@
 "Label" = "Label";
 "Box" = "Box";
 "Frame" = "Frame";
+"Height" = "Height";
 "Value" = "Value";
 "Colorize" = "Colorize";
 "Colorize value" = "Colorize value";

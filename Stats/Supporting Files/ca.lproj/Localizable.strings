@@ -211,6 +211,7 @@
 "Label" = "Etiqueta";
 "Box" = "Caixa";
 "Frame" = "Marc";
+"Height" = "Alçada";
 "Value" = "Valor";
 "Colorize" = "Acoloreix";
 "Gradient fill" = "Farciment degradat";

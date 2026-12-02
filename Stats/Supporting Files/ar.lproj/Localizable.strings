@@ -211,6 +211,7 @@
 "Label" = "تسمية";
 "Box" = "مربع";
 "Frame" = "إطار";
+"Height" = "الارتفاع";
 "Value" = "قيمة";
 "Colorize" = "تلوين";
 "Gradient fill" = "تعبئة متدرجة";

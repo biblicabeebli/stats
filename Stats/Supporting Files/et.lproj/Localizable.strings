@@ -211,6 +211,7 @@
 "Label" = "Silt";
 "Box" = "Kast";
 "Frame" = "Raam";
+"Height" = "Kõrgus";
 "Value" = "Väärtus";
 "Colorize" = "Värvi";
 "Gradient fill" = "Üleminekutäide";

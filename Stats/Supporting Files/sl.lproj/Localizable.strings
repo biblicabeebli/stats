@@ -211,6 +211,7 @@
 "Label" = "Oznaka";
 "Box" = "Škatlica";
 "Frame" = "Okvir";
+"Height" = "Višina";
 "Value" = "Vrednost";
 "Colorize" = "Obarvaj";
 "Gradient fill" = "Prelivno polnilo";

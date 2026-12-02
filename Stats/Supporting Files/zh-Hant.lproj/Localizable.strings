@@ -211,6 +211,7 @@
 "Label" = "標籤";
 "Box" = "背景";
 "Frame" = "外框";
+"Height" = "高度";
 "Value" = "數值";
 "Colorize" = "以色彩顯示";
 "Gradient fill" = "漸層填滿";

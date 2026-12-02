@@ -211,6 +211,7 @@
 "Label" = "Popisek";
 "Box" = "Výplň";
 "Frame" = "Okraj";
+"Height" = "Výška";
 "Value" = "Hodnota";
 "Colorize" = "Obarvit";
 "Gradient fill" = "Přechodová výplň";

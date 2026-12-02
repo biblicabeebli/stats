@@ -211,6 +211,7 @@
 "Label" = "Etichetă";
 "Box" = "Cutie";
 "Frame" = "Cadru";
+"Height" = "Înălțime";
 "Value" = "Valoare";
 "Colorize" = "Colorează";
 "Gradient fill" = "Umplere cu gradient";
