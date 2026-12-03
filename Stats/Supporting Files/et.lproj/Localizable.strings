@@ -212,6 +212,10 @@
 "Box" = "Kast";
 "Frame" = "Raam";
 "Height" = "Kõrgus";
+"Spacer width" = "Vahe laius";
+"Graph width" = "Graafiku laius";
+"Separator color" = "Eraldaja värv";
+"Oversample" = "Oversample";
 "Value" = "Väärtus";
 "Colorize" = "Värvi";
 "Gradient fill" = "Üleminekutäide";
@@ -224,6 +228,7 @@
 "Mini widget" = "Väike vidin";
 "Line chart widget" = "Joonediagramm";
 "Bar chart widget" = "Tulpdiagramm";
+"Multigraph" = "Mitmikdiagramm";
 "Pie chart widget" = "Sektordiagramm";
 "Network chart widget" = "Võrgudiagramm";
 "Speed widget" = "Kiiruse vidin";

@@ -212,6 +212,10 @@
 "Box" = "Boks";
 "Frame" = "Ramme";
 "Height" = "Høyde";
+"Spacer width" = "Mellomromsbredde";
+"Graph width" = "Diagrambredde";
+"Separator color" = "Skilletegnfarge";
+"Oversample" = "Oversampling";
 "Value" = "Verdi";
 "Colorize" = "Fargelegg";
 "Gradient fill" = "Gradientfyll";
@@ -224,6 +228,7 @@
 "Mini widget" = "Mini";
 "Line chart widget" = "Linjediagram";
 "Bar chart widget" = "Søylediagram";
+"Multigraph" = "Multigraf";
 "Pie chart widget" = "Kakediagram";
 "Network chart widget" = "Nettverksdiagram";
 "Speed widget" = "Fart";

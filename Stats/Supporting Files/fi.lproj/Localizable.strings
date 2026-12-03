@@ -212,6 +212,10 @@
 "Box" = "Laatikko";
 "Frame" = "Kehys";
 "Height" = "Korkeus";
+"Spacer width" = "Välin leveys";
+"Graph width" = "Kuvaajan leveys";
+"Separator color" = "Erottimen väri";
+"Oversample" = "Ylinäytteistys";
 "Value" = "Arvo";
 "Colorize" = "Värjää";
 "Gradient fill" = "Liukuväritäyttö";
@@ -224,6 +228,7 @@
 "Mini widget" = "Pieni"; // translategemma:4b
 "Line chart widget" = "Viivakaavio";
 "Bar chart widget" = "Pylväskaavio";
+"Multigraph" = "Monikaavio";
 "Pie chart widget" = "Ympyräkaavio";
 "Network chart widget" = "Verkkokaavio";
 "Speed widget" = "Nopeus";

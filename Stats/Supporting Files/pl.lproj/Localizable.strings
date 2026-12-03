@@ -212,6 +212,10 @@
 "Box" = "Tło";
 "Frame" = "Ramka";
 "Height" = "Wysokość";
+"Spacer width" = "Szerokość odstępu";
+"Graph width" = "Szerokość wykresu";
+"Separator color" = "Kolor separatora";
+"Oversample" = "Nadpróbkowanie";
 "Value" = "Wartość";
 "Colorize" = "Kolorowanie";
 "Gradient fill" = "Wypełnienie gradientowe";
@@ -224,6 +228,7 @@
 "Mini widget" = "Mini";
 "Line chart widget" = "Wykres liniowy";
 "Bar chart widget" = "Wykres słupkowy";
+"Multigraph" = "Multigraf";
 "Pie chart widget" = "Wykres kołowy";
 "Network chart widget" = "Wykres sieciowy";
 "Speed widget" = "Prędkość";

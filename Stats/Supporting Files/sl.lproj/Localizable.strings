@@ -212,6 +212,10 @@
 "Box" = "Škatlica";
 "Frame" = "Okvir";
 "Height" = "Višina";
+"Spacer width" = "Širina razmika";
+"Graph width" = "Širina grafa";
+"Separator color" = "Barva ločila";
+"Oversample" = "Prekomerno vzorčenje";
 "Value" = "Vrednost";
 "Colorize" = "Obarvaj";
 "Gradient fill" = "Prelivno polnilo";
@@ -224,6 +228,7 @@
 "Mini widget" = "Mini";
 "Line chart widget" = "Črtni diagram";
 "Bar chart widget" = "Stolpčni diagram";
+"Multigraph" = "Multigraf";
 "Pie chart widget" = "Tortni diagram";
 "Network chart widget" = "Mrežni diagram";
 "Speed widget" = "Hitrost";

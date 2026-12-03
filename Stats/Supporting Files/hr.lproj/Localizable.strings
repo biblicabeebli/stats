@@ -212,6 +212,10 @@
 "Box" = "Pozadina";
 "Frame" = "Okvir";
 "Height" = "Visina";
+"Spacer width" = "Širina razmaka";
+"Graph width" = "Širina grafikona";
+"Separator color" = "Boja razdjelnika";
+"Oversample" = "Prekomjerno uzorkovanje";
 "Value" = "Vrijednost";
 "Colorize" = "Oboji";
 "Gradient fill" = "Gradijentna ispuna";
@@ -224,6 +228,7 @@
 "Mini widget" = "Mini";
 "Line chart widget" = "Linijski dijagram";
 "Bar chart widget" = "Stupčasti dijagram";
+"Multigraph" = "Multigraf";
 "Pie chart widget" = "Kružni dijagram";
 "Network chart widget" = "Dijagram mreže";
 "Speed widget" = "Brzina";

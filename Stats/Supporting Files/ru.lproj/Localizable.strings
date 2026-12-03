@@ -212,6 +212,10 @@
 "Box" = "Фон"; // translategemma:4b
 "Frame" = "Рамка";
 "Height" = "Высота";
+"Spacer width" = "Ширина промежутка";
+"Graph width" = "Ширина графика";
+"Separator color" = "Цвет разделителя";
+"Oversample" = "Передискретизация";
 "Value" = "Значение";
 "Colorize" = "Раскрасить";
 "Gradient fill" = "Градиентная заливка";
@@ -224,6 +228,7 @@
 "Mini widget" = "Мини";
 "Line chart widget" = "Линейный график";
 "Bar chart widget" = "Гистограмма";
+"Multigraph" = "Мультиграф";
 "Pie chart widget" = "Круговая диаграмма";
 "Network chart widget" = "Сетевая диаграмма";
 "Speed widget" = "Скорость";

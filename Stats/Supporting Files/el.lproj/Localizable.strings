@@ -212,6 +212,10 @@
 "Box" = "Κουτί";
 "Frame" = "Περίγραμμα";
 "Height" = "Ύψος";
+"Spacer width" = "Πλάτος διαστήματος";
+"Graph width" = "Πλάτος γραφήματος";
+"Separator color" = "Χρώμα διαχωριστικού";
+"Oversample" = "Υπερδειγματοληψία";
 "Value" = "Τιμή";
 "Colorize" = "Χρωματισμός";
 "Gradient fill" = "Γέμισμα διαβάθμισης";
@@ -224,6 +228,7 @@
 "Mini widget" = "Μίνι";
 "Line chart widget" = "Γραμμικό διάγραμμα";
 "Bar chart widget" = "Ραβδόγραμμα";
+"Multigraph" = "Πολλαπλό γράφημα";
 "Pie chart widget" = "Διάγραμμα πίτας";
 "Network chart widget" = "Διάγραμμα δικτύου";
 "Speed widget" = "Ταχύτητα";

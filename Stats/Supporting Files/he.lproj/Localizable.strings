@@ -212,6 +212,10 @@
 "Box" = "קופסא";
 "Frame" = "מסגרת";
 "Height" = "גובה";
+"Spacer width" = "רוחב מרווח";
+"Graph width" = "רוחב גרף";
+"Separator color" = "צבע מפריד";
+"Oversample" = "דגימת יתר";
 "Value" = "ערך";
 "Colorize" = "הוספת צבע";
 "Gradient fill" = "מילוי הדרגתי";
@@ -224,6 +228,7 @@
 "Mini widget" = "מיני";
 "Line chart widget" = "מגמת שורות";
 "Bar chart widget" = "גרף עמודות";
+"Multigraph" = "גרף מרובה";
 "Pie chart widget" = "גרף עוגה";
 "Network chart widget" = "טבלת רשת";
 "Speed widget" = "מהירות";

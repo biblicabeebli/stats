@@ -212,6 +212,10 @@
 "Box" = "背景";
 "Frame" = "外框";
 "Height" = "高度";
+"Spacer width" = "間距寬度";
+"Graph width" = "圖表寬度";
+"Separator color" = "分隔線顏色";
+"Oversample" = "過取樣";
 "Value" = "數值";
 "Colorize" = "以色彩顯示";
 "Gradient fill" = "漸層填滿";
@@ -224,6 +228,7 @@
 "Mini widget" = "小型";
 "Line chart widget" = "線狀圖";
 "Bar chart widget" = "柱狀圖";
+"Multigraph" = "多重圖表";
 "Pie chart widget" = "圓形圖";
 "Network chart widget" = "流量圖";
 "Speed widget" = "讀寫速度";

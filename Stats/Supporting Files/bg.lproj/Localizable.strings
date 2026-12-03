@@ -212,6 +212,10 @@
 "Box" = "Непрозрачен фон";
 "Frame" = "Рамка";
 "Height" = "Височина";
+"Spacer width" = "Ширина на разстоянието";
+"Graph width" = "Ширина на графиката";
+"Separator color" = "Цвят на разделителя";
+"Oversample" = "Свръхсемплиране";
 "Value" = "Стойност";
 "Colorize" = "Оцветяване";
 "Gradient fill" = "Градиентно запълване";
@@ -224,6 +228,7 @@
 "Mini widget" = "Мини";
 "Line chart widget" = "Линейна диаграма";
 "Bar chart widget" = "Стълбовидна диаграма";
+"Multigraph" = "Мултиграф";
 "Pie chart widget" = "Кръгова диаграма";
 "Network chart widget" = "Мрежова диаграма";
 "Speed widget" = "Скорост";

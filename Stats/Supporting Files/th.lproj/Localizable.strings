@@ -212,6 +212,10 @@
 "Box" = "กล่อง";
 "Frame" = "เฟรม";
 "Height" = "ความสูง";
+"Spacer width" = "ความกว้างช่องว่าง";
+"Graph width" = "ความกว้างกราฟ";
+"Separator color" = "สีตัวคั่น";
+"Oversample" = "โอเวอร์แซมเปิล";
 "Value" = "ค่า";
 "Colorize" = "สีสัน";
 "Gradient fill" = "การเติมสีไล่ระดับ";
@@ -224,6 +228,7 @@
 "Mini widget" = "วิดเจ็ตขนาดเล็ก";
 "Line chart widget" = "แผนภูมิเส้น";
 "Bar chart widget" = "แผนภูมิแท่ง";
+"Multigraph" = "มัลติกราฟ";
 "Pie chart widget" = "แผนภูมิวงกลม";
 "Network chart widget" = "แผนภูมิเครือข่าย";
 "Speed widget" = "ความเร็ว";

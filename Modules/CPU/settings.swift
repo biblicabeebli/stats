@@ -125,6 +125,18 @@ internal class Settings: NSStackView, Settings_v {
             
             self.addArrangedSubview(PreferencesSection(rows))
         }
+        
+        #if arch(arm64)
+        if widgets.contains(.lineBarGraph) && !widgets.contains(.barChart) {
+            self.groupByClustersView = self.switchView(
+                action: #selector(self.toggleClustersGroup),
+                state: self.clustersGroupState
+            )
+            self.addArrangedSubview(PreferencesSection([
+                PreferencesRow(localizedString("Cluster grouping"), component: self.groupByClustersView!)
+            ]))
+        }
+        #endif
     }
     
     @objc private func changeUpdateInterval(_ sender: NSMenuItem) {

@@ -194,6 +194,14 @@ public class CPU: Module {
         ])
     }
     
+    // Core indexes where a new cluster group starts; LineBarGraph draws its extra separator there.
+    private func clusterGroupStarts(count: Int) -> Set<Int> {
+        guard self.groupByClustersState, count > 1 else { return [] }
+        let cores = SystemKit.shared.device.info.cpu?.cores ?? []
+        let types = (0..<count).map { i in cores.first(where: { $0.id == i })?.type }
+        return Set((1..<count).filter { types[$0] != types[$0 - 1] })
+    }
+    
     private func loadCallback(_ raw: CPU_Load?) {
         guard let value = raw, self.enabled else { return }
         
@@ -249,6 +257,8 @@ public class CPU: Module {
                     }
                 }
                 widget.setValue(val)
+            case let widget as LineBarGraph:
+                widget.setValue(value.usagePerCore, groupStarts: self.clusterGroupStarts(count: value.usagePerCore.count))
             case let widget as PieChart:
                 widget.setValue([
                     ColorValue(value.systemLoad, color: self.systemColor),

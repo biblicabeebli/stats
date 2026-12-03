@@ -212,6 +212,10 @@
 "Box" = "مربع";
 "Frame" = "إطار";
 "Height" = "الارتفاع";
+"Spacer width" = "عرض الفاصل";
+"Graph width" = "عرض الرسم البياني";
+"Separator color" = "لون الفاصل";
+"Oversample" = "أخذ العينات الزائد";
 "Value" = "قيمة";
 "Colorize" = "تلوين";
 "Gradient fill" = "تعبئة متدرجة";
@@ -224,6 +228,7 @@
 "Mini widget" = "مصغر";
 "Line chart widget" = "مخطط خطي";
 "Bar chart widget" = "مخطط شريطي";
+"Multigraph" = "رسم بياني متعدد";
 "Pie chart widget" = "مخطط دائري";
 "Network chart widget" = "مخطط شبكة";
 "Speed widget" = "عداد سرعة";

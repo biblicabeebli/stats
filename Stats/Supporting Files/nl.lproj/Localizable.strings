@@ -212,6 +212,10 @@
 "Box" = "Doos"; // translategemma:4b
 "Frame" = "Rand";
 "Height" = "Hoogte";
+"Spacer width" = "Breedte van de tussenruimte";
+"Graph width" = "Breedte van de grafiek";
+"Separator color" = "Scheidingskleur";
+"Oversample" = "Oversampling";
 "Value" = "Waarde";
 "Colorize" = "Inkleuren";
 "Gradient fill" = "Verloopvulling";
@@ -224,6 +228,7 @@
 "Mini widget" = "Miniwidget";
 "Line chart widget" = "Lijngrafiek";
 "Bar chart widget" = "Staafgrafiek";
+"Multigraph" = "Multigraaf";
 "Pie chart widget" = "Taartgrafiek";
 "Network chart widget" = "Netwerkgrafiek";
 "Speed widget" = "Snelheidswidget";

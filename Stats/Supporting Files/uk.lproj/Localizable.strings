@@ -212,6 +212,10 @@
 "Box" = "Тло";
 "Frame" = "Рамка";
 "Height" = "Висота";
+"Spacer width" = "Ширина проміжку";
+"Graph width" = "Ширина графіка";
+"Separator color" = "Колір роздільника";
+"Oversample" = "Передискретизація";
 "Value" = "Значення";
 "Colorize" = "Розфарбувати";
 "Gradient fill" = "Градієнтна заливка";
@@ -224,6 +228,7 @@
 "Mini widget" = "Міні";
 "Line chart widget" = "Лінійна діаграма";
 "Bar chart widget" = "Гістограма";
+"Multigraph" = "Мультиграф";
 "Pie chart widget" = "Кругова діаграма";
 "Network chart widget" = "Діаграма мережі";
 "Speed widget" = "Швидкість";

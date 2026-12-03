@@ -212,6 +212,10 @@
 "Box" = "Kutu";
 "Frame" = "Çerçeve";
 "Height" = "Yükseklik";
+"Spacer width" = "Boşluk genişliği";
+"Graph width" = "Grafik genişliği";
+"Separator color" = "Ayırıcı rengi";
+"Oversample" = "Aşırı örnekleme";
 "Value" = "Değer";
 "Colorize" = "Renklendir";
 "Gradient fill" = "Gradyan dolgu";
@@ -224,6 +228,7 @@
 "Mini widget" = "Mini widget";
 "Line chart widget" = "Çizgi grafik widget'ı";
 "Bar chart widget" = "Çubuk grafik widget'ı";
+"Multigraph" = "Çoklu grafik";
 "Pie chart widget" = "Pasta grafik widget'ı";
 "Network chart widget" = "Ağ grafiği widget'ı";
 "Speed widget" = "Hız widget'ı";

@@ -66,26 +66,44 @@
 			<key>Order</key>
 			<integer>3</integer>
 		</dict>
-		<key>pie_chart</key>
+		<key>line_bar_graph</key>
 		<dict>
 			<key>Default</key>
 			<false/>
+			<key>Color</key>
+			<string>utilization</string>
+			<key>Unsupported colors</key>
+			<array>
+				<string>pressure</string>
+			</array>
+			<key>Preview</key>
+			<dict>
+				<key>Value</key>
+				<string>0.56,0.48,0.52,0.44,0.50,0.58</string>
+			</dict>
 			<key>Order</key>
 			<integer>4</integer>
 		</dict>
-		<key>tachometer</key>
+		<key>pie_chart</key>
 		<dict>
 			<key>Default</key>
 			<false/>
 			<key>Order</key>
 			<integer>5</integer>
 		</dict>
-		<key>icon</key>
+		<key>tachometer</key>
 		<dict>
 			<key>Default</key>
 			<false/>
 			<key>Order</key>
 			<integer>6</integer>
+		</dict>
+		<key>icon</key>
+		<dict>
+			<key>Default</key>
+			<false/>
+			<key>Order</key>
+			<integer>7</integer>
 		</dict>
 	</dict>
 	<key>Settings</key>

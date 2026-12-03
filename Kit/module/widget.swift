@@ -16,6 +16,7 @@ public enum widget_t: String {
     case mini = "mini"
     case lineChart = "line_chart"
     case barChart = "bar_chart"
+    case lineBarGraph = "line_bar_graph"
     case pieChart = "pie_chart"
     case networkChart = "network_chart"
     case speed = "speed"
@@ -45,6 +46,8 @@ public enum widget_t: String {
             return LineChart(title: module, config: widgetConfig, preview: preview)
         case .barChart:
             return BarChart(title: module, config: widgetConfig, preview: preview)
+        case .lineBarGraph:
+            return LineBarGraph(title: module, config: widgetConfig, preview: preview)
         case .pieChart:
             return PieChart(title: module, config: widgetConfig, preview: preview)
         case .networkChart:
@@ -124,6 +127,7 @@ public enum widget_t: String {
         case .mini: return localizedString("Mini widget")
         case .lineChart: return localizedString("Line chart widget")
         case .barChart: return localizedString("Bar chart widget")
+        case .lineBarGraph: return localizedString("Multigraph")
         case .pieChart: return localizedString("Pie chart widget")
         case .networkChart: return localizedString("Network chart widget")
         case .speed: return localizedString("Speed widget")

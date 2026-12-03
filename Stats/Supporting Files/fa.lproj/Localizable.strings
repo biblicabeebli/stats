@@ -212,6 +212,10 @@
 "Box" = "جعبه";
 "Frame" = "فریم";
 "Height" = "ارتفاع";
+"Spacer width" = "عرض فاصله‌گذار";
+"Graph width" = "عرض نمودار";
+"Separator color" = "رنگ جداکننده";
+"Oversample" = "نمونه‌برداری بیش‌ازحد";
 "Value" = "مقدار";
 "Colorize" = "رنگی";
 "Gradient fill" = "پرکردن گرادیانی";
@@ -224,6 +228,7 @@
 "Mini widget" = "کوچک";
 "Line chart widget" = "نمودار خطی";
 "Bar chart widget" = "نمودار میله‌ای";
+"Multigraph" = "چندنمودار";
 "Pie chart widget" = "نمودار دایره‌ای";
 "Network chart widget" = "نمودار شبکه";
 "Speed widget" = "سرعت";

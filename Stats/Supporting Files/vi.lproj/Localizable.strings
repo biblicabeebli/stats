@@ -212,6 +212,10 @@
 "Box" = "Hộp";
 "Frame" = "Khung";
 "Height" = "Chiều cao";
+"Spacer width" = "Độ rộng khoảng cách";
+"Graph width" = "Độ rộng biểu đồ";
+"Separator color" = "Màu đường phân cách";
+"Oversample" = "Lấy mẫu quá mức";
 "Value" = "Giá trị";
 "Colorize" = "Tô màu";
 "Gradient fill" = "Tô màu chuyển sắc";
@@ -224,6 +228,7 @@
 "Mini widget" = "Widget nhỏ";
 "Line chart widget" = "Biểu đồ đường";
 "Bar chart widget" = "Biểu đồ cột";
+"Multigraph" = "Đa biểu đồ";
 "Pie chart widget" = "Biểu đồ tròn";
 "Network chart widget" = "Biểu đồ mạng";
 "Speed widget" = "Widget tốc độ";

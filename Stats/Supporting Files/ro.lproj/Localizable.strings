@@ -212,6 +212,10 @@
 "Box" = "Cutie";
 "Frame" = "Cadru";
 "Height" = "Înălțime";
+"Spacer width" = "Lățimea spațiului";
+"Graph width" = "Lățimea graficului";
+"Separator color" = "Culoarea separatorului";
+"Oversample" = "Supraeșantionare";
 "Value" = "Valoare";
 "Colorize" = "Colorează";
 "Gradient fill" = "Umplere cu gradient";
@@ -224,6 +228,7 @@
 "Mini widget" = "Mini";
 "Line chart widget" = "Grafic liniar"; // gemma4:31b
 "Bar chart widget" = "Diagramă cu bare"; // gemma4:31b
+"Multigraph" = "Multigraf";
 "Pie chart widget" = "Diagramă circulară"; // gemma4:31b
 "Network chart widget" = "Grafic de rețea"; // gemma4:31b
 "Speed widget" = "Viteză"; // translategemma:4b

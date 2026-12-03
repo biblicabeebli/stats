@@ -212,6 +212,10 @@
 "Box" = "Háttér";
 "Frame" = "Keret";
 "Height" = "Magasság";
+"Spacer width" = "Térköz szélessége";
+"Graph width" = "Diagram szélessége";
+"Separator color" = "Elválasztó színe";
+"Oversample" = "Túlmintavételezés";
 "Value" = "Érték megjelenítése";
 "Colorize" = "Színezés";
 "Gradient fill" = "Színátmenetes kitöltés";
@@ -224,6 +228,7 @@
 "Mini widget" = "Mini";
 "Line chart widget" = "Vonaldiagram";
 "Bar chart widget" = "Oszlopdiagram";
+"Multigraph" = "Multigráf";
 "Pie chart widget" = "Kördiagram";
 "Network chart widget" = "Hálózati diagram";
 "Speed widget" = "Sebesség";

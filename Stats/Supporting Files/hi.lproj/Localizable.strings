@@ -212,6 +212,10 @@
 "Box" = "बॉक्स";
 "Frame" = "फ्रेम";
 "Height" = "ऊँचाई";
+"Spacer width" = "स्पेसर चौड़ाई";
+"Graph width" = "ग्राफ़ चौड़ाई";
+"Separator color" = "विभाजक का रंग";
+"Oversample" = "ओवरसैंपल";
 "Value" = "मूल्य";
 "Colorize" = "रंगांकित";
 "Gradient fill" = "ग्रेडिएंट भरण";
@@ -224,6 +228,7 @@
 "Mini widget" = "मिनी";
 "Line chart widget" = "लाइन चार्ट";
 "Bar chart widget" = "बार चार्ट";
+"Multigraph" = "मल्टीग्राफ";
 "Pie chart widget" = "पाई चार्ट";
 "Network chart widget" = "नेटवर्क चार्ट";
 "Speed widget" = "गति";

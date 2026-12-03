@@ -212,6 +212,10 @@
 "Box" = "Políčko";
 "Frame" = "Orámovanie";
 "Height" = "Výška";
+"Spacer width" = "Šírka medzery";
+"Graph width" = "Šírka grafu";
+"Separator color" = "Farba oddeľovača";
+"Oversample" = "Nadvzorkovanie";
 "Value" = "Hodnota";
 "Colorize" = "Vyfarbiť";
 "Gradient fill" = "Prechodová výplň";
@@ -224,6 +228,7 @@
 "Mini widget" = "Mini";
 "Line chart widget" = "Čiarový graf";
 "Bar chart widget" = "Stĺpcový graf";
+"Multigraph" = "Multigraf";
 "Pie chart widget" = "Koláčový graf";
 "Network chart widget" = "Sieťový graf";
 "Speed widget" = "Rýchlosť";

@@ -212,6 +212,10 @@
 "Box" = "Caixa";
 "Frame" = "Quadro";
 "Height" = "Altura";
+"Spacer width" = "Largura do espaçamento";
+"Graph width" = "Largura do gráfico";
+"Separator color" = "Cor do separador";
+"Oversample" = "Sobreamostragem";
 "Value" = "Valor";
 "Colorize" = "Colorir";
 "Gradient fill" = "Preenchimento em gradiente";
@@ -224,6 +228,7 @@
 "Mini widget" = "Mini widget";
 "Line chart widget" = "Widget de gráfico linear";
 "Bar chart widget" = "Widget de gráfico de barras";
+"Multigraph" = "Multigráfico";
 "Pie chart widget" = "Widget de gráfico de setores";
 "Network chart widget" = "Widget de gráfico de rede";
 "Speed widget" = "Widget de velocidade";

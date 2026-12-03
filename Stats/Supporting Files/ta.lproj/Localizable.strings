@@ -212,6 +212,10 @@
 "Box" = "பெட்டி";
 "Frame" = "சட்டகம்";
 "Height" = "உயரம்";
+"Spacer width" = "இடைவெளி அகலம்";
+"Graph width" = "வரைபட அகலம்";
+"Separator color" = "பிரிப்பானின் நிறம்";
+"Oversample" = "ஓவர்சாம்பிள்";
 "Value" = "மதிப்பு";
 "Colorize" = "வண்ணமூட்டு";
 "Gradient fill" = "சாய்வு வண்ண நிரப்புதல்";
@@ -224,6 +228,7 @@
 "Mini widget" = "மினி"; // qwen3.8:27b
 "Line chart widget" = "வரி வரைபடம்";
 "Bar chart widget" = "பட்டை வரைபடம்";
+"Multigraph" = "பல வரைபடம்";
 "Pie chart widget" = "பை வரைபடம்";
 "Network chart widget" = "வலைப்பின்னல் வரைபடம்";
 "Speed widget" = "வேகம்";

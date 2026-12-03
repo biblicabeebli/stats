@@ -212,6 +212,10 @@
 "Box" = "Caixa";
 "Frame" = "Marc";
 "Height" = "Alçada";
+"Spacer width" = "Amplada de l'espai";
+"Graph width" = "Amplada del gràfic";
+"Separator color" = "Color del separador";
+"Oversample" = "Sobremostreig";
 "Value" = "Valor";
 "Colorize" = "Acoloreix";
 "Gradient fill" = "Farciment degradat";
@@ -224,6 +228,7 @@
 "Mini widget" = "Mini widget";
 "Line chart widget" = "Gràfic de línies";
 "Bar chart widget" = "Gràfic de barres";
+"Multigraph" = "Multigràfic";
 "Pie chart widget" = "Gràfic circular";
 "Network chart widget" = "Gràfic de xarxa";
 "Speed widget" = "Velocitat";

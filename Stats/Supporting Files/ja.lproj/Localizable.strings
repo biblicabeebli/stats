@@ -212,6 +212,10 @@
 "Box" = "塗りつぶし";
 "Frame" = "枠線";
 "Height" = "高さ";
+"Spacer width" = "間隔の幅";
+"Graph width" = "グラフの幅";
+"Separator color" = "区切り線の色";
+"Oversample" = "オーバーサンプル";
 "Value" = "数値";
 "Colorize" = "カラーで表示";
 "Gradient fill" = "グラデーション塗りつぶし";
@@ -224,6 +228,7 @@
 "Mini widget" = "ミニ";
 "Line chart widget" = "線グラフ";
 "Bar chart widget" = "棒グラフ";
+"Multigraph" = "マルチグラフ";
 "Pie chart widget" = "円グラフ";
 "Network chart widget" = "ネットワーク使用状況チャート";
 "Speed widget" = "速度";

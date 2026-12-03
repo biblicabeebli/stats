@@ -107,6 +107,21 @@ public class BarChart: WidgetWrapper {
         fatalError("init(coder:) has not been implemented")
     }
     
+    // Default width for count values. LineBarGraph reuses it so both widgets take the same space by default.
+    // these numbers are an attempt to keep it visible on retina screens
+    public static func valuesWidth(_ count: Int, offset: CGFloat) -> CGFloat {
+        switch count {
+        case 0, 1: return 10 + (offset*2)
+        case 2: return 22
+        case 3...4: return 30 // 3,4
+        case 5...8: return 40 // 5,6,7,8
+        case 9...12: return 50 // 9..12
+        case 13...16: return 76 // 13..16
+        case 17...32: return 84 // 17..32
+        default: return 118 // > 32
+        }
+    }
+    
     public override func draw(_ dirtyRect: NSRect) {
         super.draw(dirtyRect)
         
@@ -129,24 +144,7 @@ public class BarChart: WidgetWrapper {
         let lineWidth = 1 / (NSScreen.main?.backingScaleFactor ?? 1)
         let offset = lineWidth / 2
         
-        switch value.count {
-        case 0, 1:
-            width += 10 + (offset*2)
-        case 2:
-            width += 22
-        case 3...4: // 3,4
-            width += 30
-        case 5...8: // 5,6,7,8
-            width += 40
-        case 9...12: // 9..12
-            width += 50
-        case 13...16: // 13..16
-            width += 76
-        case 17...32: // 17..32
-            width += 84
-        default: // > 32
-            width += 118
-        }
+        width += BarChart.valuesWidth(value.count, offset: offset)
         
         if self.labelState {
             let letterHeight = self.frame.height / 3

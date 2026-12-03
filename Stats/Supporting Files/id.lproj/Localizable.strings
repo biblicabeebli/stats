@@ -212,6 +212,10 @@
 "Box" = "Kotak";
 "Frame" = "Bingkai";
 "Height" = "Tinggi";
+"Spacer width" = "Lebar spasi";
+"Graph width" = "Lebar grafik";
+"Separator color" = "Warna pemisah";
+"Oversample" = "Oversampling";
 "Value" = "Nilai";
 "Colorize" = "Warnai"; // gemma4:31b
 "Gradient fill" = "Isian gradien";
@@ -224,6 +228,7 @@
 "Mini widget" = "Kecil";
 "Line chart widget" = "Diagram garis";
 "Bar chart widget" = "Diagram batang";
+"Multigraph" = "Multigrafik";
 "Pie chart widget" = "Diagram pie";
 "Network chart widget" = "Diagram jaringan";
 "Speed widget" = "Kecepatan";

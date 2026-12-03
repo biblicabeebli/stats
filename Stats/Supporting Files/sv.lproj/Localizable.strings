@@ -212,6 +212,10 @@
 "Box" = "Låda";
 "Frame" = "Ram";
 "Height" = "Höjd";
+"Spacer width" = "Mellanrumsbredd";
+"Graph width" = "Diagrambredd";
+"Separator color" = "Avskiljarens färg";
+"Oversample" = "Översampling";
 "Value" = "Värde";
 "Colorize" = "Färglägg";
 "Gradient fill" = "Övertoningsfyllning";
@@ -224,6 +228,7 @@
 "Mini widget" = "Mini";
 "Line chart widget" = "Linjediagram";
 "Bar chart widget" = "Stapeldiagram";
+"Multigraph" = "Multigraf";
 "Pie chart widget" = "Cirkeldiagram";
 "Network chart widget" = "Nätverksdiagram";
 "Speed widget" = "Hastighet";
