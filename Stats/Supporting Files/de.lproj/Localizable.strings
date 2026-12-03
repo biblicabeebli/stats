@@ -213,9 +213,9 @@
 "Frame" = "Rahmen";
 "Height" = "Höhe";
 "Spacer width" = "Abstandsbreite";
-"Graph width" = "Graphbreite";
-"Separator color" = "Trennerfarbe";
-"Oversample" = "Übersampling";
+"Graph width" = "Diagrammbreite";
+"Separator color" = "Trennlinienfarbe";
+"Oversample" = "Oversampling";
 "Value" = "Wert";
 "Colorize" = "Einfärben";
 "Gradient fill" = "Verlaufsfüllung";
